@@ -97,30 +97,78 @@ On Render, each account receives its own unique URLs (Render automatically appen
 | **Update** | `PUT` | `/api/v1/faculty/:id` | Modify faculty details |
 | **Delete** | `DELETE` | `/api/v1/faculty/:id` | Remove faculty record |
 
+> [!IMPORTANT]
+> **Windows Users Note:** 
+> * **In Command Prompt (CMD):** Single quotes `'` do not work and `&` is a special operator. Use outer double quotes `"..."` with escaped inner quotes (`\"`), and `AI and DS` as shown below.
+> * **In PowerShell:** Always type **`curl.exe`** instead of `curl` (because PowerShell aliases `curl` to `Invoke-WebRequest`).
+
+---
+
 ##### 1. CREATE — Add New Faculty (POST):
-```bash
-curl -X POST https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty -H "Content-Type: application/json" -d '{"id":3,"name":"Dr.Kumar","department":"CSE","subject":"Java"}'
-```
+* **Mac / Linux / Git Bash:**
+  ```bash
+  curl -X POST https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty -H "Content-Type: application/json" -d '{"id":6,"name":"Dr.Kumar","department":"CSE","subject":"Java"}'
+  ```
+* **Windows Command Prompt (CMD):**
+  ```cmd
+  curl -X POST https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty -H "Content-Type: application/json" -d "{\"id\":6,\"name\":\"Dr.Kumar\",\"department\":\"CSE\",\"subject\":\"Java\"}"
+  ```
+* **Windows PowerShell:**
+  ```powershell
+  curl.exe -X POST https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty -H "Content-Type: application/json" -d '{\"id\":6,\"name\":\"Dr.Kumar\",\"department\":\"CSE\",\"subject\":\"Java\"}'
+  ```
+
+---
 
 ##### 2. READ ALL — Get All Faculty (GET):
-```bash
-curl -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty
-```
+* **Mac / Linux / Windows CMD:**
+  ```bash
+  curl -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty
+  ```
+* **Windows PowerShell:**
+  ```powershell
+  curl.exe -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty
+  ```
+
+---
 
 ##### 3. READ BY ID — Get Faculty by ID (GET):
-```bash
-curl -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/3
-```
+* **Mac / Linux / Windows CMD:**
+  ```bash
+  curl -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6
+  ```
+* **Windows PowerShell:**
+  ```powershell
+  curl.exe -X GET https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6
+  ```
+
+---
 
 ##### 4. UPDATE — Modify Faculty by ID (PUT):
-```bash
-curl -X PUT https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/3 -H "Content-Type: application/json" -d '{"name":"Dr.Kumar","department":"AI & DS","subject":"Python"}'
-```
+* **Mac / Linux / Git Bash:**
+  ```bash
+  curl -X PUT https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6 -H "Content-Type: application/json" -d '{"name":"Dr.Kumar","department":"AI and DS","subject":"Python"}'
+  ```
+* **Windows Command Prompt (CMD):**
+  ```cmd
+  curl -X PUT https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6 -H "Content-Type: application/json" -d "{\"name\":\"Dr.Kumar\",\"department\":\"AI and DS\",\"subject\":\"Python\"}"
+  ```
+* **Windows PowerShell:**
+  ```powershell
+  curl.exe -X PUT https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6 -H "Content-Type: application/json" -d '{\"name\":\"Dr.Kumar\",\"department\":\"AI and DS\",\"subject\":\"Python\"}'
+  ```
+
+---
 
 ##### 5. DELETE — Remove Faculty by ID (DELETE):
-```bash
-curl -X DELETE https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/3
-```
+* **Mac / Linux / Windows CMD:**
+  ```bash
+  curl -X DELETE https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6
+  ```
+* **Windows PowerShell:**
+  ```powershell
+  curl.exe -X DELETE https://<YOUR-FILE-PERSISTENT-DOMAIN-URL>/api/v1/faculty/6
+  ```
 
 ---
 
