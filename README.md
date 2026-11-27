@@ -82,9 +82,16 @@ On Render, each account receives its own unique URLs (Render automatically appen
 ### 💻 Step 4: In Case Sir Asks for Terminal cURL Commands (CRUD Testing)
 
 > [!TIP]
-> If your instructor asks you to execute **cURL commands in the terminal** to demonstrate CRUD operations directly, use the commands below.
+> **⚡ Instant Command Generator (Zero Setup - No Python Required):**
+> Instead of manually editing `<YOUR-FILE-PERSISTENT-DOMAIN-URL>`, you can generate all ready-to-copy commands for your specific OS by running:
+> ```bash
+> npm run curl:gen
+> ```
+> *(Or on Mac/Linux: `./generate-curl.sh`)*
 > 
-> *Replace `<YOUR-FILE-PERSISTENT-DOMAIN-URL>` with your own Render domain from Step 3 (e.g. `file-persistent-app.onrender.com` or `file-persistent-app-xxxx.onrender.com`).*
+> Simply paste your Render URL when prompted, and it will output all error-free commands tailored for your OS (Mac/Linux, Windows CMD, or PowerShell)!
+
+*(Or manually copy the commands below and replace `<YOUR-FILE-PERSISTENT-DOMAIN-URL>` with your own Render domain from Step 3, e.g. `file-persistent-app.onrender.com` or `file-persistent-app-xxxx.onrender.com`):*
 
 #### 📁 Faculty File Persistence API (`/api/v1/faculty`)
 *Demonstrates File-based JSON persistence (`fs.readFileSync` / `fs.writeFileSync`) in Node.js & Express.*
